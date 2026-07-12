@@ -1,6 +1,5 @@
+<img width="1279" height="719" alt="Color-Changer" src="https://github.com/user-attachments/assets/https://github.com/ayaz300/Color-Changer/blob/main/Color-Changer.png" />
 # 🎨 Color Changer
-
-![Color Changer Banner](https://via.placeholder.com/1200x400.png?text=Color+Changer)
 
 A simple and interactive **Color Changer Web Application** built using **HTML, CSS, and JavaScript**. This project allows users to change the webpage background color with a single click and also generate random colors dynamically.
 
@@ -26,9 +25,9 @@ This project is beginner-friendly and demonstrates the basics of:
 
 ## 📸 Preview
 
-![Project Screenshot](screenshot.png)
+https://github.com/ayaz300/Color-Changer/blob/main/Color-Changer.png
 
-> Add your project screenshot by uploading an image named `screenshot.png` in your repository.
+> Add your project screenshot by uploading an image named `https://github.com/ayaz300/Color-Changer/blob/main/Color-Changer.png` in your repository.
 
 ---
 
@@ -62,7 +61,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/color-changer.git
+git clone https://github.com/ayaz300/color-changer.git
 ```
 
 ### 2. Open the project folder
