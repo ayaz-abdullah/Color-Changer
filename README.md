@@ -1,4 +1,4 @@
-<img width="1279" height="719" alt="Color-Changer" src="https://github.com/user-attachments/assets/https://github.com/ayaz300/Color-Changer/blob/main/Color-Changer.png" />
+<img width="1279" height="719" alt="Color-Changer" src="https://github.com/ayaz300/Color-Changer/blob/main/Color-Changer.png" />
 # 🎨 Color Changer
 
 A simple and interactive **Color Changer Web Application** built using **HTML, CSS, and JavaScript**. This project allows users to change the webpage background color with a single click and also generate random colors dynamically.
